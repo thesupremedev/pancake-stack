@@ -135,22 +135,14 @@ did something similar for the timer. `game.py` has a `tick()` function that take
 one second, and the GUI calls it every second with `gr.Timer`. In the tests I just call
 `tick()` ten times instead of actually waiting ten seconds.
 
-At one point I had a lot more in the game: levels, points, streaks, a hint button and a
-history of the last six moves. I took all of it out again. It was too much for what's
-meant to be a simple project, and none of it taught anything about stacks or queues.
-The VIP stayed because it does, and I added the timer after that.
-
-Gradio had some surprises too. It picks light or dark colours based on your system
+Gradio was a little unfamiliar to me too. It picks light or dark colours based on your system
 setting, so my dark panels ended up next to light buttons, and I had to set every theme
 colour to the same value for both modes. I also put the clock in its own `gr.HTML` box,
 because redrawing the whole scene every second would have restarted the animations on
-the customer cards. The timer even changed how I recorded my demo: 10 seconds isn't
-enough time to explain a mistake out loud, so I do the clicks first and talk after.
+the customer cards.
 
 ## Opportunities
 
-- I'd bring back levels and scoring, but done more carefully. The timer already makes
-  the game harder as you go, so levels with taller orders would fit with it.
 - I'm not sure the 2 second minimum is fair for a 3 pancake order. I'd like to have a
   few people play it and see where they give up, then adjust `MIN_TIME`.
 - Customers further back in the line could give up and leave if they wait too long.
@@ -165,7 +157,7 @@ enough time to explain a mistake out loud, so I do the clicks first and talk aft
 
 ## Wins
 
-I'm happiest that you can't win without understanding why a stack reverses order. The
+I'm happiest about the fact that you can't win without understanding why a stack reverses order. The
 Python line under the plate shows what each click actually does, so you see
 `plate.append("Plain")` or `line.popleft()` happen while you play.
 
