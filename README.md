@@ -149,7 +149,7 @@ the customer cards.
   That would show what happens when a queue backs up.
 - A Redo button would add a second stack, the same way a browser's back and forward
   buttons work.
-- Keyboard shortcuts for each flavour would make the faster levels less about mouse
+- Keyboard shortcuts for each flavour would make the short time limits less about mouse
   speed. I'd also like a mode that doesn't rely only on colour.
 - More flavours and toppings, and some sound effects when you serve.
 - I'd like to put it on Hugging Face Spaces so people can play it without installing
